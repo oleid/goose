@@ -7,6 +7,14 @@
   "base_url": "https://api.mistral.ai/v1/chat/completions",
   "models": [
     {
+      "name": "mistral-large-latest",
+      "context_limit": 1048576
+    },
+    {
+      "name": "mistral-large-4",
+      "context_limit": 1048576
+    },
+    {
       "name": "mistral-medium-latest",
       "context_limit": 128000
     },
